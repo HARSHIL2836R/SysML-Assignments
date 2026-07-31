@@ -1,0 +1,11 @@
+Systems for Machine Learning
+Copyright 2026 Harshil Solanki
+
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+--------------------------------------------------------------------------
+Third-party code
+--------------------------------------------------------------------------
+
+PA1/ builds on nanoGPT (https://github.com/karpathy/nanoGPT),
+Copyright (c) 2022 Andrej Karpathy, MIT licensed.
